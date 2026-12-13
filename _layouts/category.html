@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+<p class="lead">{{ page.intro }}</p>
+{% assign items = site.projects | where: "category", page.category | sort: "order" %}
+{% if items.size > 0 %}<div class="grid">{% for p in items %}{% include card.html project=p %}{% endfor %}</div>
+{% else %}<div class="placeholder empty">Projects coming soon</div>{% endif %}

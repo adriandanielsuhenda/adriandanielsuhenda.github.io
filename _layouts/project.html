@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign dir = page.url | remove: "/index" %}{% assign folder = page.relative_path | remove: "index.md" %}
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.summary }}</p>
+  <p class="meta">{{ page.context }}{% if page.date_range %} &middot; {{ page.date_range }}{% endif %}</p>
+  <ul class="tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  <div class="body">{{ content }}</div>
+  <div class="gallery">
+    {% assign count = 0 %}
+    {% for f in site.static_files %}{% if f.path contains folder %}
+      {% assign ext = f.extname | downcase %}{% assign src = dir | append: '/' | append: f.name | relative_url %}
+      {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}{% assign count = count | plus: 1 %}<a href="{{ src }}"><img src="{{ src }}" alt="{{ page.title }} photo"></a>
+      {% elsif ext == ".mp4" or ext == ".webm" %}{% assign count = count | plus: 1 %}<video src="{{ src }}" controls preload="metadata"></video>{% endif %}
+    {% endif %}{% endfor %}
+    {% if count == 0 %}<div class="placeholder">Photos coming soon</div><div class="placeholder">CAD renders coming soon</div><div class="placeholder">Demo video coming soon</div>{% endif %}
+  </div>
+</article>
