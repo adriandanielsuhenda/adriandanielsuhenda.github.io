@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="hero">
+  {% assign shot = nil %}{% for f in site.static_files %}{% if f.path contains "/images/headshot." %}{% assign shot = f %}{% endif %}{% endfor %}
+  {% if shot %}<img class="headshot" src="{{ shot.path | relative_url }}" alt="{{ site.title }}">{% else %}<div class="headshot placeholder">Headshot</div>{% endif %}
+  <div>
+    <h1>Hi, I'm Adrian.</h1>
+    <p>I'm a mechanical engineering student at the University of British Columbia. I like designing things that solve real problems, from flight-critical aircraft parts to electromechanical systems.</p>
+    <p>I'm looking for opportunities to keep building, try new ideas and make an impact.</p>
+  </div>
+</section>
+
+<h2>Project highlights</h2>
+{% assign featured = site.projects | where: "featured", true | sort: "order" %}
+<div class="grid">{% for p in featured %}{% include card.html project=p %}{% endfor %}</div>
+
+<h2>Explore</h2>
+<div class="grid cats">
+  <a class="card box" href="{{ '/work/' | relative_url }}"><h3>Work Experience</h3><p>Co-op and industry roles.</p><span>View projects &rarr;</span></a>
+  <a class="card box" href="{{ '/school/' | relative_url }}"><h3>School &amp; Clubs</h3><p>UBC AeroDesign and engineering builds.</p><span>View projects &rarr;</span></a>
+  <a class="card box" href="{{ '/personal/' | relative_url }}"><h3>Personal Projects</h3><p>Things I build on my own time.</p><span>View projects &rarr;</span></a>
+</div>

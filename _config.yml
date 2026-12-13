@@ -1,0 +1,20 @@
+# Your details. Edit these and the whole site updates.
+title: Adrian Suhenda
+email: suhendaadriandaniel@gmail.com
+linkedin: https://www.linkedin.com/in/adrian-suhenda
+url: https://adriandanielsuhenda.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
