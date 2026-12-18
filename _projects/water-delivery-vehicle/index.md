@@ -9,15 +9,15 @@ featured: true
 order: 2
 ---
 ## Problem
-- Design an RC vehicle that can get through an obstacle course with steep inclines and undulations.
-- Extinguish flames at various positions and dump water as quickly as possible.
-- Balance weight, volume, material use, cost, speed and power, which all affected competition scoring.
+- Design an RC vehicle capable of traversing through an obstacle course with steep inclines and undulations
+- The vehicle must be able to extinguish flames at various positions and dump water as quickly as possible
+- Trade-offs between weight, volume, material use, cost, speed, power usage, all affected vehicle competition scoring
 
 ## Solution
-- Built a modular aluminum chassis to house the drivetrain, pressurized water vessel, hose and electronics.
-- Used a 1:80 gearbox to maximize output torque while keeping speed, with high-friction wheels for traction.
-- Placed the water vessel to maximize capacity without shifting the center of gravity and hurting stability.
-- Optimized the hose nozzle for range and coverage, on a multi-axis servo-controlled mount.
+- Modular aluminium chassis to house drivetrain, pressurized water vessel, water hose, electronics compartment
+- 1:80 gearbox to maximize output torque while maintaining speed, high friction wheels to increase traction
+- Improved water vessel placement to maximize capacity without shifting CoG and affecting its stability
+- Optimized hose nozzle design to increase spraying range and area of effect, on a multi-axial servo-controlled mount
 
 ## Results
-- Completed all mission objectives, placing in the top 30% of the competing cohort.
+- Successfully completed all mission objectives, securing a top 30% performance within the competing cohort
