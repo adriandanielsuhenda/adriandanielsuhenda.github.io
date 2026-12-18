@@ -1,23 +1,23 @@
 ---
 title: Extinguishing Water Delivery Vehicle
-summary: A pressurized-water RC vehicle that completed all mission objectives and placed in the top 30%.
-context: UBC engineering project
+summary: A pressurized-water RC vehicle with a servo-aimed nozzle that completed every mission objective and placed in the top 30%.
+context: UBC engineering design project
 date_range: Feb 2026 – Apr 2026
-tags: [CAD, Waterjet, Aluminum chassis, Gearing, Servo control]
+tags: [Fluid systems, Nozzle design, DFMA, FMEA, Waterjet, Servo control, SolidWorks]
 category: school
 featured: true
 order: 2
 ---
 ## Problem
-- Design an RC vehicle capable of traversing through an obstacle course with steep inclines and undulations
-- The vehicle must be able to extinguish flames at various positions and dump water as quickly as possible
-- Trade-offs between weight, volume, material use, cost, speed, power usage, all affected vehicle competition scoring
+- Design an RC vehicle that crosses an obstacle course with steep inclines and undulations, then extinguishes a candle at varying positions with a pressurized water spray
+- Balance weight, volume, material use, cost, speed and power draw, which all fed into competition scoring
 
 ## Solution
-- Modular aluminium chassis to house drivetrain, pressurized water vessel, water hose, electronics compartment
-- 1:80 gearbox to maximize output torque while maintaining speed, high friction wheels to increase traction
-- Improved water vessel placement to maximize capacity without shifting CoG and affecting its stability
-- Optimized hose nozzle design to increase spraying range and area of effect, on a multi-axial servo-controlled mount
+- Prototyped 14+ nozzle geometries in CAD and physical tests, comparing spray range and coverage, and mounted the final nozzle on a multi-axis servo-aimed system
+- Tuned the pressure vessel's water-to-air ratio through testing and settled on 39%, which sustained a 5 m spray range for 8 s
+- Designed and waterjet-cut an aluminum nozzle tower and mounts using DFMA, and ran an FMEA that identified bend-fatigue risk and drove a redesign projected to cut that risk by 50%
+- Vehicle platform: modular aluminum chassis housing the drivetrain, pressure vessel, hose and electronics, a 1:80 gearbox for torque on inclines, high-friction wheels for traction, and a vessel position that maximizes capacity without raising the center of gravity or hurting stability
 
 ## Results
-- Successfully completed all mission objectives, securing a top 30% performance within the competing cohort
+- Completed all mission objectives, including candle extinguishing, and placed in the top 30% of the cohort
+- Sustained a 5 m spray for 8 s at the tuned water-to-air ratio
