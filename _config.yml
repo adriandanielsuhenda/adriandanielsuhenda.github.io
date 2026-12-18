@@ -1,4 +1,3 @@
-# The portfolio is one page driven by _data/projects.yml. Old project pages are parked in _projects (excluded).
 # Your details. Edit these and the whole site updates.
 title: Adrian Suhenda
 email: suhendaadriandaniel@gmail.com
@@ -9,4 +8,13 @@ markdown: kramdown
 kramdown:
   input: GFM
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, _projects]
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
