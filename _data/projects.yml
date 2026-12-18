@@ -1,0 +1,72 @@
+# One entry per project, shown in this order. Edit text here; add photos to assets/images/ and list them under images.
+- title: Aircraft Tail Boom Mounts
+  subtitle: UBC AeroDesign
+  problem:
+    - Aircraft tail boom connection experienced high bending stresses under aerodynamic loading and in flight
+    - Minimal mass was required to preserve flight stability and SAE AeroDesign competition scoring performance
+    - Minimal volume was required to prevent interference with other fuselage components in the aircraft
+  solution:
+    - Designed lightweight PETG-CF tail mounts in SolidWorks, validated through design iterations using FEA
+    - Experimented with different 3D-printing filament material properties to optimize for a yield strength to weight ratio
+    - Utilized first-principles engineering concepts to direct load paths and optimized geometry for lightening features
+    - Validated structural integrity through shear and bending moment analysis in MATLAB and simulated physical tests
+  results:
+    - Reduced component weight by 50% while increasing strength by 150% compared to initial prototypes
+    - Achieved a FoS of 2.8 against fracture, allowing the mounts to withstand 2 kg forces while weighing under 16 g each
+    - Successfully withstood flight testing and technical inspections, contributing to a <em>1st Place</em> Flight Readiness Review finish at SAE AeroDesign Micro Class East 2026
+  images:
+    - { file: tail-mounts.jpg, ratio: 0.870, alt: Printed tail boom mounts clamped in a bending test }
+    - { file: tail-fuselage.jpg, ratio: 1.175, alt: Aircraft fuselage under construction }
+    - { file: tail-fea.jpg, ratio: 1.193, alt: FEA stress plots of the tail mount }
+
+- title: Extinguishing Water Delivery Vehicle
+  problem:
+    - Design an RC vehicle capable of traversing through an obstacle course with steep inclines and undulations
+    - The vehicle must be able to extinguish flames at various positions and dump water as quickly as possible
+    - Trade-offs between weight, volume, material use, cost, speed, power usage, all affected vehicle competition scoring
+  solution:
+    - Modular aluminium chassis to house drivetrain, pressurized water vessel, water hose, electronics compartment
+    - 1:80 gearbox to maximize output torque while maintaining speed, high friction wheels to increase traction
+    - Improved water vessel placement to maximize capacity without shifting CoG and affecting its stability
+    - Optimized hose nozzle design to increase spraying range and area of effect, on a multi-axial servo-controlled mount
+  results:
+    - Successfully completed all mission objectives, securing a top 30% performance within the competing cohort
+  images:
+    - { file: water-1.jpg, ratio: 1.328, alt: Water delivery vehicle with pressurized water vessel }
+    - { file: water-cad.jpg, ratio: 1.962, alt: SolidWorks model of the nozzle tower }
+    - { file: water-2.jpg, ratio: 0.750, alt: Vehicle chassis and drivetrain }
+
+- title: Magnetic Levitation Device
+  problem:
+    - Develop system capable of suspending metallic object using electromagnetic force against gravity
+    - Maintain object position in air continuously to avoid suddenly falling or colliding with the electromagnet
+  solution:
+    - Built a device using electromagnets, Hall-Effect sensors, and circuitry to adjust magnetic force and object position
+    - Manufactured chassis components from interpreting engineering drawings, using lathes, mills, and machine tools
+    - Soldered electrical components into a custom PCB to implement a feedback-based control loop
+  results:
+    - Successfully achieved stable magnetic levitation through precise tuning and adjustment of potentiometers
+    - Increased practical understanding of mechatronic systems, control loop behaviour, and dynamically unstable systems
+    - Developed hands-on experience in troubleshooting oscillations, sensor inconsistency, and electromechanical issues
+  images:
+    - { file: maglev-device.jpg, ratio: 0.747, alt: Magnetic levitation device suspending an object }
+    - { file: maglev-schematic.jpg, ratio: 1.613, alt: Control circuit schematic }
+    - { file: maglev-pcb.jpg, ratio: 1.308, alt: Soldered control PCB }
+
+- title: Autonomous Arduino Claw
+  problem:
+    - Design and construct a mechanically stable claw device to grip and manipulate objects of varying weight and size
+    - Integrate weight, material and power constraints into a functioning object manipulation prototype
+    - Balance grip force, range of motion, and structural stability to prevent technical failure during operation
+  solution:
+    - Assembled a structurally sound claw using lightweight materials including cardboard and aluminium reinforcements
+    - Programmed an Arduino microcontroller to control claw opening and closing behaviour and autonomous detection
+    - Iteratively refined claw geometry and linkage positioning to improve grip reliability and overall performance
+  results:
+    - Successfully developed functioning claw capable of manipulating and lifting, heavy, light, delicate, and bulky objects
+    - Improved mechanical reliability through iterative testing, load-bearing experiments, and structural optimization
+    - Accurately implemented ultrasonic-based object detection and autonomous operation of the claw
+  images:
+    - { file: claw-1.jpg, ratio: 0.725, alt: Arduino claw prototype }
+    - { file: claw-drawing.jpg, ratio: 0.762, alt: Claw isometric drawing }
+    - { file: claw-round1.jpg, ratio: 0.679, alt: First-round claw prototype }
