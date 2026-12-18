@@ -1,6 +1,6 @@
 {% assign p = include.project %}{% assign dir = p.url | remove: "/index" %}{% assign folder = p.relative_path | remove: "index.md" %}
 {% assign cover = nil %}{% assign first = nil %}
-{% for f in site.static_files %}{% if f.path contains folder %}{% assign ext = f.extname | downcase %}{% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}{% unless first %}{% assign first = f %}{% endunless %}{% if f.basename == "cover" %}{% assign cover = f %}{% endif %}{% endif %}{% endif %}{% endfor %}
+{% assign coll = site.collections | where: "label", "projects" | first %}{% for f in coll.files %}{% if f.path contains folder %}{% assign ext = f.extname | downcase %}{% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}{% unless first %}{% assign first = f %}{% endunless %}{% if f.basename == "cover" %}{% assign cover = f %}{% endif %}{% endif %}{% endif %}{% endfor %}
 {% unless cover %}{% assign cover = first %}{% endunless %}
 <a class="card" href="{{ dir | append: '/' | relative_url }}">
   {% if cover %}<img class="thumb" src="{{ dir | append: '/' | append: cover.name | relative_url }}" alt="{{ p.title }}">{% else %}<div class="thumb placeholder">Photo coming soon</div>{% endif %}
