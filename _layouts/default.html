@@ -3,11 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio - {{ site.title }}</title>
-  <meta name="description" content="Mechanical engineering portfolio of {{ site.title }}, UBC.">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="Mechanical engineering projects by {{ site.title }}, UBC.">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-  <main class="page">{{ content }}</main>
+  <header class="wrap nav">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% assign resume = site.static_files | where: "path", "/resume.pdf" | first %}{% if resume %}<a href="{{ resume.path | relative_url }}">Resume</a>{% endif %}
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+      <a href="mailto:{{ site.email }}">Email</a>
+    </nav>
+  </header>
+  <main class="wrap">{{ content }}</main>
+  <footer class="wrap">&copy; {{ site.time | date: "%Y" }} {{ site.title }}</footer>
 </body>
 </html>
