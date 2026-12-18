@@ -1,21 +1,31 @@
-# Adrian Suhenda's portfolio
+# Adrian Suhenda – portfolio
 
-Live at https://adriandanielsuhenda.github.io. Changes appear a few minutes after you commit.
+Live site: https://adriandanielsuhenda.github.io
 
-## Add a project
-1. On GitHub: **Add file > Create new file**, and name it `_projects/my-project-name/index.md`.
-2. Paste in the contents of `_projects/_template/index.md`, fill it in and commit.
-3. Open the new folder, choose **Add file > Upload files**, and drag in photos or videos.
+## Adding or editing a project
 
-Use lowercase folder and file names with hyphens, no spaces.
+Each project is one folder in `_projects/`:
 
-## Photos and video
-- Any `.jpg`, `.png`, `.webp`, `.gif`, `.mp4` or `.webm` in a project folder shows on that page.
-- Name one `cover.jpg` (or `.png`) to use it on the cards.
-- Keep files under 25 MB (GitHub's limit for browser uploads).
+```
+_projects/
+  tail-boom-mounts/
+    index.md        <- text, tags, order
+    1-tail-mounts.jpg
+    2-tail-fuselage.jpg
+    3-tail-fea.jpg
+```
 
-## Other things
-- Headshot: upload `images/headshot.jpg`.
-- Resume: upload `resume.pdf` to the top folder (no phone number). The Resume link then appears.
-- Name, email, LinkedIn: edit `_config.yml`.
-- Home page bio: edit `index.html`.
+- Every image or video (`.jpg .png .webp .gif .mp4 .webm`) in the folder appears automatically in the project gallery, in filename order.
+- The card on the home page uses `cover.jpg` if there is one, otherwise the first file alphabetically. Prefix files with `1-`, `2-`, `3-` to control order.
+- `index.md` front matter: `title`, `summary`, `context`, `date_range`, `tags`, `featured` (true = shown on home), `order` (home page position), and `published: false` to hide a project.
+- The body of `index.md` is plain Markdown (the PDF layout uses Problem / Solution / Results).
+
+## Site-wide
+
+- Headshot: add `images/headshot.jpg` and it appears in the hero.
+- Resume: add `resume.pdf` at the root and a Resume link appears in the header.
+- Name, email and LinkedIn live in `_config.yml`.
+
+## Workflow
+
+Ask Claude for the change (swap, crop, reorder photos, edit text, add a project). Claude edits a local copy and shows a preview. Nothing goes live until you say "push".
