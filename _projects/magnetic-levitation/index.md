@@ -1,22 +1,23 @@
 ---
 title: Magnetic Levitation Device
-summary: Stable levitation of a metal object using Hall-effect feedback and a soldered control circuit.
+summary: Stabilized an open-loop unstable electromagnet system with Hall-effect feedback and a hand-tuned analog compensator.
 context: UBC engineering project
-tags: [Electromagnetics, Hall-effect sensors, Soldering, PCB, Lathe and mill]
+date_range: Aug 2025 – Sep 2025
+tags: [Control systems, Hall-effect sensing, Analog circuits, PCB soldering, Lathe and mill]
 category: school
 featured: true
 order: 3
 ---
 ## Problem
-- Develop system capable of suspending metallic object using electromagnetic force against gravity
-- Maintain object position in air continuously to avoid suddenly falling or colliding with the electromagnet
+- Suspend a ferromagnetic object against gravity with an electromagnet. The system is open-loop unstable: the attractive force grows as the air gap shrinks, so any disturbance makes the object fall or snap onto the coil
+- Hold the object at a fixed position continuously, which requires closed-loop feedback fast enough to correct the gap before the object is lost
 
 ## Solution
-- Built a device using electromagnets, Hall-Effect sensors, and circuitry to adjust magnetic force and object position
-- Manufactured chassis components from interpreting engineering drawings, using lathes, mills, and machine tools
-- Soldered electrical components into a custom PCB to implement a feedback-based control loop
+- Closed the loop with a Hall-effect sensor measuring the object's position, feeding an analog compensator that drives the coil through a current-sensing driver stage
+- Tuned the compensator gain with a potentiometer, adjustable from roughly 21× to 128× (LM324 op-amp stage, set by 100–600 kΩ over 4.7 kΩ), balancing response speed against oscillation
+- Soldered and debugged a 40+ component analog control PCB, tracing oscillation and sensor inconsistency to their root causes with an oscilloscope and multimeter
+- Machined 10+ chassis components to ±0.1 mm on a lathe and mill from engineering drawings, so the sensor, coil and object stayed aligned
 
 ## Results
-- Successfully achieved stable magnetic levitation through precise tuning and adjustment of potentiometers
-- Increased practical understanding of mechatronic systems, control loop behaviour, and dynamically unstable systems
-- Developed hands-on experience in troubleshooting oscillations, sensor inconsistency, and electromechanical issues
+- Achieved stable levitation of a metal object by tuning the feedback loop until the oscillations were resolved
+- Gained hands-on experience with closed-loop control of a dynamically unstable plant, sensor noise and offset, and electromechanical troubleshooting
