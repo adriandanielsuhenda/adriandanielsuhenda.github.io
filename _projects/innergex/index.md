@@ -6,6 +6,7 @@ date_range: Sep 2026 – Present
 tags: [Hydroelectric energy, Operations]
 category: work
 featured: false
+published: false
 order: 1
 ---
 *Details coming soon.*
