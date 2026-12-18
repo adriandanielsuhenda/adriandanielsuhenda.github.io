@@ -8,15 +8,15 @@ featured: true
 order: 3
 ---
 ## Problem
-- Develop a system that suspends a metal object against gravity using electromagnetic force.
-- Hold the object in place continuously, without it falling or hitting the electromagnet.
+- Develop system capable of suspending metallic object using electromagnetic force against gravity
+- Maintain object position in air continuously to avoid suddenly falling or colliding with the electromagnet
 
 ## Solution
-- Used electromagnets, Hall-effect sensors and circuitry to adjust magnetic force and object position.
-- Machined chassis components from engineering drawings on lathes, mills and other machine tools.
-- Soldered components into a custom PCB to implement a feedback control loop.
+- Built a device using electromagnets, Hall-Effect sensors, and circuitry to adjust magnetic force and object position
+- Manufactured chassis components from interpreting engineering drawings, using lathes, mills, and machine tools
+- Soldered electrical components into a custom PCB to implement a feedback-based control loop
 
 ## Results
-- Achieved stable magnetic levitation by tuning potentiometers.
-- Built practical understanding of mechatronics, control loops and dynamically unstable systems.
-- Gained hands-on experience troubleshooting oscillation, sensor inconsistency and electromechanical issues.
+- Successfully achieved stable magnetic levitation through precise tuning and adjustment of potentiometers
+- Increased practical understanding of mechatronic systems, control loop behaviour, and dynamically unstable systems
+- Developed hands-on experience in troubleshooting oscillations, sensor inconsistency, and electromechanical issues
