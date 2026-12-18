@@ -10,7 +10,7 @@ layout: default
   <div class="body">{{ content }}</div>
   <div class="gallery">
     {% assign count = 0 %}
-    {% for f in site.static_files %}{% if f.path contains folder %}
+    {% assign coll = site.collections | where: "label", "projects" | first %}{% for f in coll.files %}{% if f.path contains folder %}
       {% assign ext = f.extname | downcase %}{% assign src = dir | append: '/' | append: f.name | relative_url %}
       {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".webp" or ext == ".gif" %}{% assign count = count | plus: 1 %}<a href="{{ src }}"><img src="{{ src }}" alt="{{ page.title }} photo"></a>
       {% elsif ext == ".mp4" or ext == ".webm" %}{% assign count = count | plus: 1 %}<video src="{{ src }}" controls preload="metadata"></video>{% endif %}
